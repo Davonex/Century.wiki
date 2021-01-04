@@ -2,4 +2,5 @@ Welcome to the Century wiki!
 
 * https://github.com/deck-of-cards/deck-of-cards
 * http://kbjr.github.io/node-cards/
+* http://selfthinker.github.io/CSS-Playing-Cards/ 
 * https://jsfiddle.net/Davonex/q4zL1os5/12/
