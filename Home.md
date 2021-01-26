@@ -6,3 +6,5 @@ Welcome to the Century wiki!
 * https://jsfiddle.net/Davonex/q4zL1os5/12/
 * https://www.toptal.com/designers/htmlarrows/
 * https://3dtransforms.desandro.com/
+
+* https://github.com/ellisonleao/magictools
