@@ -8,3 +8,5 @@ Welcome to the Century wiki!
 * https://3dtransforms.desandro.com/
 
 * https://github.com/ellisonleao/magictools
+
+* http://snowdream.github.io/javascript-style-guide/javascript-style-guide/fr/conditionals.html
